@@ -1,0 +1,1 @@
+Documentation at: https://skycoder42.github.io/QtAutoUpdater/
